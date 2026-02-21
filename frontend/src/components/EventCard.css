@@ -1,0 +1,54 @@
+.event-card {
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 16px;
+    background: white;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    transition: box-shadow 0.2s ease;
+}
+
+.event-card:hover {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.event-category {
+    display: inline-block;
+    background: #007bff;
+    color: white;
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-size: 12px;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.event-title {
+    margin: 8px 0;
+    font-size: 18px;
+    color: #333;
+}
+
+.event-details {
+    margin-top: 12px;
+}
+
+.event-details p {
+    margin: 6px 0;
+    color: #666;
+    font-size: 14px;
+}
+
+.event-date {
+    margin-bottom: 8px;
+}
+
+.event-venue {
+    margin-bottom: 8px;
+}
+
+.event-price {
+    font-weight: 600;
+    color: #28a745;
+    font-size: 16px;
+    margin-top: 12px;
+}

@@ -7,6 +7,25 @@ namespace EventsApi.Controllers;
 [Route("api/[controller]")]
 public class EventsController : ControllerBase
 {
+    // GET api/events
+    [HttpGet]
+    public ActionResult<IEnumerable<Event>> Get()
+    {        
+        return Ok(_events);
+    }
+
+
+    // GET api/events/{id}
+    [HttpGet("{id}")]
+    public ActionResult<Event> Get(int id)
+    {
+        var ev = _events.FirstOrDefault(e => e.Id == id);
+        if (ev == null)
+        {
+            return NotFound();
+        }
+        return Ok(ev);
+    }
     private static readonly List<Event> _events = new()
     {
         new Event
@@ -71,9 +90,5 @@ public class EventsController : ControllerBase
         }
     };
 
-    // GET api/events
-
-
-    // GET api/events/{id}
-
+    
 }

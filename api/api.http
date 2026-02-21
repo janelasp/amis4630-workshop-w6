@@ -3,4 +3,14 @@
 GET {{api_HostAddress}}/weatherforecast/
 Accept: application/json
 
-###
+### Test 1: Get all events
+GET {{api_HostAddress}}/events/
+Accept: application/json
+
+### Test 2: Get event with id 1
+GET {{api_HostAddress}}/events/1
+Accept: application/json
+
+### Test 3: Get event with id 999 (should return 404)
+GET {{api_HostAddress}}/events/999
+Accept: application/json
